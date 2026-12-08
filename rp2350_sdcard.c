@@ -20,7 +20,7 @@ static unsigned requested_baud_rate = 0;
 unsigned long microseconds_in_wait = 0;
 unsigned long microseconds_in_data = 0;
 
-__attribute((weak)) volatile unsigned char verbose = 0;
+__attribute((weak)) unsigned char verbose = 0;
 
 __attribute((weak)) void yield(void) {
     __DSB(); __WFE();

@@ -13,3 +13,8 @@ void spi_sd_write_blocks_end(void);
 void spi_sd_restore_baud_rate(void);
 
 unsigned long long get_card_sector_count(void);
+
+/* provided by caller or modules other than the corresponding .c file due to fatfs shenanigans */
+extern unsigned char verbose;
+void yield(void); /* if not provided by caller, a weak symbol impl will be used */
+extern unsigned char diskio_initted;

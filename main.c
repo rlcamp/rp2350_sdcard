@@ -35,7 +35,7 @@
 
 extern void yield(void);
 
-volatile unsigned char verbose = 0;
+unsigned char verbose = 0;
 
 __attribute((weak))
 uint32_t get_fattime(void) {
