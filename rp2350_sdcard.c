@@ -219,9 +219,9 @@ int spi_sd_init(unsigned baud_rate_reduction) {
     gpio_set_function(12, GPIO_FUNC_SPI);
     gpio_pull_up(12);
 
-    gpio_init(15);
     gpio_set_dir(15, GPIO_OUT);
     cs_high();
+    gpio_set_function(15, GPIO_FUNC_SIO);
 
     /* clear miso */
     cs_low();
